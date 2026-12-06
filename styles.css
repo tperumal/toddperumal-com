@@ -199,36 +199,3 @@ footer.site ul { display: flex; gap: 20px; flex-wrap: wrap; list-style: none; ma
   a { color: #111; }
 }
 
-/* Proof strip */
-.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin-top: 8px; }
-.stat { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 20px; display: flex; flex-direction: column; gap: 6px; }
-.stat strong { font-size: 32px; letter-spacing: -0.02em; line-height: 1.1; color: var(--text); }
-.stat span { font-size: 14px; color: var(--muted); line-height: 1.45; }
-.stat .where { font-family: var(--mono); font-size: 12px; color: var(--accent); }
-
-/* Case study cards */
-.cases { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; }
-.case { display: flex; flex-direction: column; gap: 12px; text-decoration: none; color: var(--text); }
-.case:hover { border-color: var(--border-strong); color: var(--text); }
-.case h3 { margin: 0; font-size: 22px; letter-spacing: -0.01em; line-height: 1.2; }
-.case p { margin: 0; color: var(--muted); font-size: 15px; line-height: 1.55; }
-.case .result { color: var(--text); font-weight: 500; }
-
-/* Loop */
-.loop { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; list-style: none; padding: 0; margin: 20px 0 0; counter-reset: step; }
-.loop li { counter-increment: step; background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 16px; font-size: 15px; }
-.loop li::before { content: "0" counter(step); display: block; font-family: var(--mono); font-size: 12px; color: var(--accent); margin-bottom: 6px; }
-.prose { max-width: 680px; color: #d4d4d8; }
-.prose p { margin: 0 0 14px; }
-
-/* Offers */
-.offers { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
-.offers .card { display: flex; flex-direction: column; gap: 8px; }
-.offers h3 { margin: 0; font-size: 18px; }
-.offers p { margin: 0; color: var(--muted); font-size: 15px; }
-
-.cta { margin-top: 72px; display: flex; flex-direction: column; gap: 16px; align-items: flex-start; }
-.cta h2 { margin: 0; font-size: clamp(28px, 5vw, 40px); letter-spacing: -0.02em; line-height: 1.1; }
-
-.article .callout { background: var(--surface); border: 1px solid var(--border); border-left: 0; border-radius: var(--radius); padding: 20px 24px; margin: 24px 0; }
-.article .callout p { margin: 0; }
