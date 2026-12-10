@@ -125,6 +125,9 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 .cover-basic .c-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
 .cover-basic .c-grid span { height: 4px; background: #111111; }
 .cover-basic .c-grid span:nth-child(3) { background: #d0021b; }
+.cover-placeholder { background: #f4f4f5; color: var(--ink); }
+.cover-placeholder .c-sub { font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-3); }
+.cover-placeholder .c-title { font-size: clamp(1.9rem, 1.2rem + 2.8vw, 3.2rem); color: var(--ink-2); }
 .cover-dlt { background: #f6d6e3; color: #3a1022; }
 .cover-dlt .c-title { font-style: italic; font-size: clamp(2rem, 1.2rem + 3.2vw, 3.6rem); }
 
