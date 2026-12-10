@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FRAN · Todd Perumal</title>
+  <meta name="description" content="How I cut a life-management app down to the part we used, shared lists, and rebuilt it from scratch.">
+  <meta property="og:title" content="FRAN: cutting an app down to what we used">
+  <meta property="og:description" content="A case study in building less, from Todd Perumal.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://toddperumal.com/fran">
+  <meta property="og:image" content="https://toddperumal.com/images/fran-before-after.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="904">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://toddperumal.com/fran">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/">Todd Perumal</a>
+    <nav class="nav" aria-label="Main">
+      <a href="/#projects">Projects</a>
+      <a href="/#ventures">Ventures</a>
+      <a href="/#posts">Posts</a>
+      <a href="/#about">About</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <header class="case-head">
+    <p class="kicker">Case study · Consumer app · 2026</p>
+    <h1>FRAN: cutting an app down to what we used</h1>
+    <p>Shared lists for my household. Version one tried to run our whole life. Version two does one thing well.</p>
+    <dl class="facts">
+      <div><dt>Role</dt><dd>Product, design, build</dd></div>
+      <div><dt>Stack</dt><dd>React, Supabase, Vercel</dd></div>
+      <div><dt>Platform</dt><dd>Web app for phones</dd></div>
+      <div><dt>Users</dt><dd>My partner and me</dd></div>
+    </dl>
+  </header>
+
+  <figure class="case-figure">
+    <img src="images/fran-before-after.jpg" width="1200" height="904" alt="Side by side: FRAN version one, a busy dashboard with mood check-ins, weather, tasks, fitness and meals; and FRAN version two, a calm home screen with three colored list tiles.">
+    <figcaption>Left: FRAN v1's dashboard. Right: FRAN v2's home screen, December 2026.</figcaption>
+  </figure>
+
+  <div class="case-body">
+    <h2>The problem</h2>
+    <p>In early 2026 I built FRAN, a life-management app for my partner and me. It had lists, planning, fitness, meals, voice commands and an AI brain-dump that sorted your thoughts into the right place. It did a lot.</p>
+    <p>By summer we had stopped using it. It was buggy, it was complicated, and I was tired of how it looked. We went back to Apple Notes.</p>
+
+    <h2>What version one taught me</h2>
+    <ul>
+      <li>The shared lists were the part we leaned on most.</li>
+      <li>We never used the AI features. They were the most fun to build and the least useful.</li>
+      <li>Reliability mattered more than features. A simple app that always works beats a clever one that sometimes doesn't.</li>
+    </ul>
+
+    <h2>The cut</h2>
+    <p>Version two is a clean rebuild with a new codebase and a new database, scoped to shared lists only. The bar was simple: be quicker and more dependable than Apple Notes.</p>
+  </div>
+
+  <div class="case-pair case-figure">
+    <div class="case-body">
+      <ul>
+        <li>Colored list tiles on the home screen, with a count of what's left on each.</li>
+        <li>Changes show instantly and sync live between both phones.</li>
+        <li>A "Just added" feed shows what the other person put on a list.</li>
+        <li>Lists can be shared or private.</li>
+        <li>It works with no signal and catches up when you're back online, which matters most in a grocery store.</li>
+        <li>No AI features.</li>
+      </ul>
+    </div>
+    <figure class="phone" style="margin: 0">
+      <img src="images/fran-offline.jpg" width="780" height="1688" decoding="async" alt="A FRAN grocery list on a phone with a banner reading: No signal, 2 changes will sync when you're back." loading="lazy">
+      <figcaption>Offline: changes wait and sync later.</figcaption>
+    </figure>
+  </div>
+
+  <div class="case-body">
+    <h2>How I built it</h2>
+    <p>I planned version two as five small steps, each one shippable in an evening, and built it with AI-assisted development. Each step went out as a pull request with a preview link, and I tested it on my phone before merging. The original FRAN stays live and untouched while version two grows.</p>
+
+    <h2>What's next</h2>
+    <p>Features come back only when we miss them. For now that means using it every day and fixing what gets in the way.</p>
+
+    <p class="post-links" style="margin-top: 24px"><a href="https://franv2.vercel.app">Visit the product</a><a href="/#projects">Back to projects</a></p>
+  </div>
+</main>
+
+<footer class="site-footer" style="margin-top: 64px">
+  <div class="wrap">
+    <span>Todd Perumal</span>
+    <nav aria-label="Elsewhere">
+      <a href="https://www.linkedin.com/in/toddperumal">LinkedIn</a>
+      <a href="https://github.com/tperumal">GitHub</a>
+      <a href="https://toddperumal.substack.com">Substack</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>
