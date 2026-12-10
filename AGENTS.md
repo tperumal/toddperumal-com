@@ -11,7 +11,7 @@ Todd Perumal's personal site: his identity and body of work. Not a sales site fo
 
 ## Adding a project
 
-1. Add a 4:3 image to `images/` (1200x900 JPEG, real screenshot). No screenshot yet: use a typographic `.cover` in `styles.css`.
+1. Add a 16:10 image to `images/` (1200x750 JPEG, real screenshot). No screenshot yet: use a typographic `.cover` in `styles.css`.
 2. Copy an `<article class="project">` block in `index.html`. Keep: meta line (discipline · status), name, one or two sentence description, and one link only if it goes somewhere real.
 3. A fuller story gets its own page, like `fran.html`.
 
