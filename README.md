@@ -2,11 +2,11 @@
 
 Personal site and portfolio. Plain HTML and CSS, no build step, deployed on Vercel.
 
-- `index.html` – home and build log
-- `fran-v2.html` – FRAN v2 case study (served at `/fran-v2`)
-- `resume.html` – resume (served at `/resume`)
-- `styles.css` – shared styles ("Build log" design: dark ground, Inter + JetBrains Mono, lime accent)
+- `index.html`: home (intro, projects, ventures, posts, about)
+- `fran.html`: FRAN case study (served at `/fran`)
+- `styles.css`: editorial design (Newsreader + Inter, white, blue accent)
+- `images/`: project images, 4:3 at 1200x900 JPEG for project cards
 
-Run locally: open `index.html`, or `npx serve .` for clean URLs.
+Run locally: `npx serve .` for clean URLs.
 
-Text in amber `.placeholder` spans still needs real content.
+See AGENTS.md for the rules on adding projects and keeping private details off the site.

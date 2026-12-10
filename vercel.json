@@ -1,4 +1,8 @@
 {
   "cleanUrls": true,
-  "trailingSlash": false
+  "trailingSlash": false,
+  "redirects": [
+    { "source": "/fran-v2", "destination": "/fran", "permanent": true },
+    { "source": "/resume", "destination": "/", "permanent": false }
+  ]
 }
