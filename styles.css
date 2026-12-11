@@ -196,6 +196,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 .rows .name a { color: var(--ink); text-decoration: none; }
 .rows .name a:hover { color: var(--accent); }
 .rows .desc { margin: 4px 0 0; font-size: 15px; color: var(--ink-2); }
+.rows .row-links { display: flex; flex-wrap: wrap; gap: 0 20px; }
 .venture h3 a { color: var(--ink); text-decoration: none; }
 @media (max-width: 1000px) {
   .groups { grid-template-columns: minmax(0, 1fr); }
