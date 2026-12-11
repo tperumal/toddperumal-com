@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Neon Puck · Todd Perumal</title>
+  <meta name="description" content="Real-time air hockey for two players, on one screen or online with a room code.">
+  <meta property="og:title" content="Neon Puck: two-player air hockey in the browser">
+  <meta property="og:description" content="A game from Todd Perumal.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://toddperumal.com/neon-puck">
+  <meta property="og:image" content="https://toddperumal.com/images/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://toddperumal.com/neon-puck">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css?v=20261211b">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/">Todd Perumal</a>
+    <nav class="nav" aria-label="Main">
+      <a href="/#projects">Projects</a>
+      <a href="/#ventures">Ventures</a>
+      <a href="/#posts">Posts</a>
+      <a href="/#about">About</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <header class="case-head">
+    <p class="kicker">Case study · Game · 2026</p>
+    <h1>Neon Puck: two-player air hockey in the browser</h1>
+    <p>A glowing arcade air hockey game you can play with a friend on one screen, or online by sharing a four-letter room code.</p>
+    <p class="post-links"><a href="https://neon-puck.onrender.com">Play Neon Puck</a><a href="https://github.com/tperumal/neon-puck">View the code</a></p>
+    <dl class="facts">
+      <div><dt>Role</dt><dd>Design, build</dd></div>
+      <div><dt>Stack</dt><dd>Node.js, Socket.io, Canvas</dd></div>
+      <div><dt>Platform</dt><dd>Web, with an iOS build</dd></div>
+      <div><dt>Players</dt><dd>Two</dd></div>
+    </dl>
+  </header>
+
+  <figure class="case-figure">
+    <img src="images/neon-puck.jpg" width="1200" height="750" alt="Neon Puck at the start of a game: a red paddle on the left, a teal paddle on the right, a 0 to 0 score and a glowing GO! in the center.">
+    <figcaption>The start of a local two-player game.</figcaption>
+  </figure>
+
+  <div class="case-body">
+    <h2>What it is</h2>
+    <p>Neon Puck is air hockey with neon arcade visuals: glowing paddles and puck, particle effects and a little screen shake. First to seven wins.</p>
+    <ul>
+      <li><strong>Local:</strong> two people share one device, each controlling a half of the table with touch, so it works well on an iPad.</li>
+      <li><strong>Online:</strong> one player creates a room and shares a four-letter code, and the other joins from anywhere.</li>
+      <li>Every sound is generated in the browser with the Web Audio API. There are no audio files.</li>
+    </ul>
+
+    <h2>How it works</h2>
+    <p>Online games run on the server. The server owns the game state, and the same physics code runs on both the server and each player's screen, so the two players stay in sync. The game itself is plain HTML5 Canvas and JavaScript with no build step.</p>
+
+    <h2>How it grew</h2>
+    <p>The first version, with local and online play, came together in a day in February 2026. A week later I wrapped it as an iOS app with landscape mode, a custom icon and App Store screenshots.</p>
+
+    <p class="post-links" style="margin-top: 24px"><a href="https://neon-puck.onrender.com">Play Neon Puck</a><a href="/#more">Back to projects</a></p>
+    <p style="font-size: 14px; color: var(--ink-3)">The game server sleeps when no one is playing, so the first load can take a few seconds.</p>
+  </div>
+</main>
+
+<footer class="site-footer" style="margin-top: 64px">
+  <div class="wrap">
+    <span>Todd Perumal</span>
+    <nav aria-label="Elsewhere">
+      <a href="https://www.linkedin.com/in/toddperumal">LinkedIn</a>
+      <a href="https://github.com/tperumal">GitHub</a>
+      <a href="https://toddperumal.substack.com">Substack</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>
