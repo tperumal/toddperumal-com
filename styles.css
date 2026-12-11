@@ -103,6 +103,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 .project h3 a:hover { color: var(--accent); }
 .project p.desc { margin: 6px 0 0; color: var(--ink-2); }
 .project .more { display: inline-flex; align-items: center; min-height: 44px; font-weight: 500; font-size: 15px; }
+.project .more-links { display: flex; flex-wrap: wrap; gap: 0 20px; margin: 0; }
 
 /* Typographic covers for projects without a screenshot yet */
 .cover {
