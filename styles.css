@@ -184,7 +184,24 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 .case-pair .phone { max-width: 300px; }
 
 /* Tablet and phone */
+.projects.featured { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.groups { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px clamp(24px, 4vw, 48px); }
+.group { min-width: 0; }
+.group-h { margin: 0 0 4px; font-size: 12.5px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink); }
+.rows { list-style: none; margin: 0; padding: 0; }
+.rows li { padding: 14px 0; border-bottom: 1px solid var(--rule); }
+.rows .meta { margin: 0; font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-3); }
+.rows .name { margin: 4px 0 0; font-family: var(--serif); font-size: 1.3rem; line-height: 1.2; }
+.rows .name a { color: var(--ink); text-decoration: none; }
+.rows .name a:hover { color: var(--accent); }
+.rows .desc { margin: 4px 0 0; font-size: 15px; color: var(--ink-2); }
+.venture h3 a { color: var(--ink); text-decoration: none; }
+@media (max-width: 1000px) {
+  .projects.featured { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .groups { grid-template-columns: minmax(0, 1fr); }
+}
 @media (max-width: 760px) {
+  .projects.featured { grid-template-columns: minmax(0, 1fr); }
   .projects, .ventures, .about { grid-template-columns: minmax(0, 1fr); }
   .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .case-pair { grid-template-columns: minmax(0, 1fr); }
